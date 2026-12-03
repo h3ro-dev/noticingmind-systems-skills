@@ -1,0 +1,532 @@
+{
+  "schema_version": "1.0.0",
+  "repo_slug": "noticingmind-systems-skills",
+  "repo_name": "h3ro-dev/noticingmind-systems-skills",
+  "github_owner": "h3ro-dev",
+  "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills",
+  "title": "NoticingMind Systems & Frameworks Agent Skills",
+  "subtitle": "Twelve operational Agent Skills distilling NoticingMind's flagship non-book systems realms — first-principles engineering, fractal 80/20 leverage, LLM architecture, Dr. Robert Pope's executive clarity teachings, Gödelian formal-system debugging, Elemental Star polarity, Hermetic cycles, Bashar's state-first frames, and the 10 UX Laws x Make It Stick craft standard.",
+  "license": "MIT",
+  "cluster": "noticingmind-systems",
+  "source_author": "James Brady / Utlyze (NoticingMind Systems Suite)",
+  "source_work": "NoticingMind Knowledge Realms 00001, 00004, 00008, 00019, 00020, 00027, 00030, 00031 & Consolidated 10 UX Laws Standard",
+  "skill_count": 12,
+  "realms_covered": [
+    {
+      "realm": "00019",
+      "name": "Elon Musk's 5-Step Engineering Algorithm",
+      "thinkers": ["Elon Musk", "Walter Isaacson", "Ashlee Vance"],
+      "mapped_skills": ["nm-musk-five-step-delete", "nm-idiot-index-cost-strip"]
+    },
+    {
+      "realm": "00020",
+      "name": "The Pareto Engine (80/20 Power Laws)",
+      "thinkers": ["Vilfredo Pareto", "Joseph M. Juran", "Benoit Mandelbrot", "Richard Koch"],
+      "mapped_skills": ["nm-pareto-fractal-pruner"]
+    },
+    {
+      "realm": "00008",
+      "name": "Inside the LLM Mind",
+      "thinkers": ["Ashish Vaswani", "Yoshua Bengio", "Geoffrey Hinton"],
+      "mapped_skills": ["nm-llm-architecture-prompt-budget"]
+    },
+    {
+      "realm": "00031",
+      "name": "Dr. Robert Pope's Consciousness Dials",
+      "thinkers": ["Dr. Robert Pope"],
+      "mapped_skills": [
+        "nm-pope-projection-filter-audit",
+        "nm-pope-alignment-gauge-inquiry",
+        "nm-pope-clarity-over-control"
+      ]
+    },
+    {
+      "realm": "00027",
+      "name": "Gödel, Escher, Bach: Strange Loops",
+      "thinkers": ["Douglas Hofstadter", "Kurt Gödel", "M.C. Escher", "J.S. Bach"],
+      "mapped_skills": ["nm-geb-strange-loop-debugger"]
+    },
+    {
+      "realm": "00001",
+      "name": "Elemental Star",
+      "thinkers": ["James Brady"],
+      "mapped_skills": ["nm-elemental-polarity-compass"]
+    },
+    {
+      "realm": "00004",
+      "name": "Laws of Hermetics",
+      "thinkers": ["Three Initiates", "Classical Hermeticism"],
+      "mapped_skills": ["nm-hermetic-systems-lens"]
+    },
+    {
+      "realm": "00030",
+      "name": "Bashar's Formula & Parallel Reality Frames",
+      "thinkers": ["Darryl Anka / Bashar"],
+      "mapped_skills": ["nm-bashar-excitement-belief-frames"]
+    },
+    {
+      "realm": "ux-laws",
+      "name": "10 Classical UX Laws x Ryo Lu Craft x Make It Stick Standard",
+      "thinkers": ["Jakob Nielsen", "Paul Fitts", "George Miller", "Larry Tesler", "Ryo Lu", "Peter C. Brown"],
+      "mapped_skills": ["nm-ux-laws-makeitstick-auditor"]
+    }
+  ],
+  "skills": [
+    {
+      "slug": "nm-musk-five-step-delete",
+      "title": "Five-Step Process Deletion & Anti-Flufferbot Protocol",
+      "category": "Operations, Engineering & Throughput",
+      "realm": "00019",
+      "source_author": "Elon Musk / Walter Isaacson / Ashlee Vance",
+      "source_work": "NoticingMind Realm 00019: Elon Musk's 5-Step Engineering Algorithm",
+      "source_books": ["Elon Musk (Walter Isaacson)", "Elon Musk (Ashlee Vance)"],
+      "tagline": "Question requirements by human name, delete zombie steps first, simplify handoffs, accelerate the real bottleneck, and automate strictly last.",
+      "what_it_is": "An operational workflow-stripping protocol enforcing the strict 1->2->3->4->5 engineering sequence: auditing every requirement for a living human owner (killing department ghosts and smart-person halos), deleting unowned parts/processes with a reversible 10% put-back calibration guard, collapsing fragmented handoffs, compressing feedback loops at the true bottleneck, and gating automation until geometry is clean.",
+      "when_to_use": "Use before buying SaaS tools or building AI automation, when auditing bloated approvals, meetings, or onboarding pipelines, or when speed-ups are piling up WIP queues and rework without raising output.",
+      "smb_problems_solved": [
+        "Blocking expensive AI or Zapier automations built on top of unowned legacy steps (the Flufferbot Trap)",
+        "Eliminating zombie reports, forms, and approvals kept alive solely by department names rather than living human owners",
+        "Collapsing 10+ fragmented service handoffs into one unified delivery cell before hiring or scaling",
+        "Stopping upstream speed-ups that flood downstream bottlenecks with rework and WIP"
+      ],
+      "deliverables": [
+        "Baseline & Out-of-Order Trap diagnostic check",
+        "Step 1 & 2 Requirement Ownership Matrix (ZOMBIE / HALO / PROTECTED CORE) with reversible 14-day pause plan",
+        "Step 3 Handoff Collapse & rigidity trade-off evaluation",
+        "Step 4 Feedback-Loop Compression plan and Step 5 Pre-Automation Gate approval"
+      ],
+      "triggers": [
+        "run Elon Musk's 5-step algorithm",
+        "delete zombie steps before automating",
+        "audit our bloated approval workflow",
+        "avoid automating a broken process",
+        "question requirements by human name",
+        "10 percent put-back deletion audit"
+      ],
+      "repo_path": "skills/nm-musk-five-step-delete/SKILL.md",
+      "supporting_files": [
+        "skills/nm-musk-five-step-delete/templates/five-step-deletion-audit.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-idiot-index-cost-strip",
+      "title": "First-Principles Idiot Index & Vendor Cost Deconstructor",
+      "category": "Operations, Engineering & Throughput",
+      "realm": "00019",
+      "source_author": "Elon Musk / Ashlee Vance / Walter Isaacson",
+      "source_work": "NoticingMind Realm 00019: The Idiot Index Foundry & First-Principles Atom Press",
+      "source_books": ["Elon Musk (Ashlee Vance)", "Elon Musk (Walter Isaacson)"],
+      "tagline": "Divide finished quotes by their bare commodity, compute, or labor floor to expose middleman bloat and unlock first-principles cost breakthroughs.",
+      "what_it_is": "A quantitative vendor-quote and BOM teardown protocol calculating the Idiot Index (Finished Price / Raw Commodity or Compute Floor), peeling the 4-layer markup tower (subcontractors, legacy paperwork, low-volume custom tooling, multi-part complexity), checking sub-floor (<1.0x) traps and legitimate precision/IP floors honestly, and evaluating COTS or base-material swaps.",
+      "when_to_use": "Use when evaluating steep supplier BOMs, hardware fabrication quotes, enterprise SaaS/AI wrapper pricing, or agency retainers, and whenever deciding between renegotiating, swapping to COTS, or building in-house.",
+      "smb_problems_solved": [
+        "Exposing thin 50x-100x SaaS/AI wrappers and middleman contractor markups before signing annual contracts",
+        "Breaking price anchoring to 'industry standard' quotes via bare commodity and API/compute floor math",
+        "Evaluating adjacent-industry COTS substitutions and simpler base materials without sacrificing hard constraints",
+        "Avoiding sub-floor (<1.0x) loss-leader lock-in traps and naive build-vs-buy maintenance mistakes"
+      ],
+      "deliverables": [
+        "Itemized Raw Commodity / Compute / Labor Floor & Idiot Index readout",
+        "4-Layer Markup Tower decomposition separating removable bloat from legitimate yield/IP floors",
+        "COTS & Base-Material Swap evaluation",
+        "Build vs. Renegotiate vs. Buy comparison table with payback window"
+      ],
+      "triggers": [
+        "calculate the idiot index",
+        "first-principles cost breakdown",
+        "audit this expensive vendor quote",
+        "should we build or buy this tool",
+        "decompose BOM markup layers",
+        "check if this SaaS quote is bloated"
+      ],
+      "repo_path": "skills/nm-idiot-index-cost-strip/SKILL.md",
+      "supporting_files": [
+        "skills/nm-idiot-index-cost-strip/templates/idiot-index-worksheet.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-pareto-fractal-pruner",
+      "title": "Fractal 80/20 & 64/4 Vital-Few Pruner & Bottleneck Shear",
+      "category": "Strategy, Focus & Leverage",
+      "realm": "00020",
+      "source_author": "Vilfredo Pareto / Joseph M. Juran / Benoit Mandelbrot / Richard Koch",
+      "source_work": "NoticingMind Realm 00020: The Pareto Engine (80/20 Power Laws)",
+      "source_books": [],
+      "tagline": "Rank-sort chaos to uncover the 4% super-core, insure against Whale Shock fragility, shield quiet enablers, and prune bottom noise to double bottleneck output.",
+      "what_it_is": "A five-stage leverage and subtraction engine uniting the Mediocristan-vs-Extremistan outlier filter, Pareto rank-sorting (exposing the 16:1 per-item yield gap), Double-80/20 fractal zoom (64/4 and 51/1) with Whale Shock single-point fragility stress-testing, Juran's Useful-Many Enabler shield, and bottleneck pruning gated against zero-overhead automated long tails.",
+      "when_to_use": "Use when drowning in 30-100 equal-looking tasks, clients, features, or bugs; when auditing revenue concentration risk; when pruning low-margin accounts/projects to unclog finite human bottlenecks; or when deciding whether to keep an automated long tail.",
+      "smb_problems_solved": [
+        "Ending equal-effort inbox burnout by identifying the top 20% and vital 4% driving 64%-80% of net profit",
+        "Catching fatal single-client or single-channel Whale Shock concentration risk before an anchor leaves",
+        "Preventing reckless cost-cutting that accidentally severs quiet QA, onboarding, or bookkeeping enablers",
+        "More than doubling team throughput by deleting noisy bottom accounts/projects clogging finite bottleneck hours"
+      ],
+      "deliverables": [
+        "Mediocristan vs. Extremistan & Bottleneck-Drag gate verdict",
+        "Rank-sorted Vital 20% and Fractal 4% Super-Core table with Whale Shock hedge plans",
+        "Juran Useful-Many Protected Enabler shield list",
+        "Active Stop-Doing Pruning List with calendar reinvestment lock for freed hours"
+      ],
+      "triggers": [
+        "run an 80/20 pareto audit",
+        "find our vital 4 percent super-core",
+        "prune low-margin clients or backlog noise",
+        "check whale shock revenue concentration risk",
+        "which quiet enablers must we protect before cutting",
+        "bell curve vs power law check"
+      ],
+      "repo_path": "skills/nm-pareto-fractal-pruner/SKILL.md",
+      "supporting_files": [
+        "skills/nm-pareto-fractal-pruner/templates/double-80-20-pruning-sheet.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-llm-architecture-prompt-budget",
+      "title": "LLM Geometry, Attention-Budget & Agent Architecture Planner",
+      "category": "AI Systems & Architecture",
+      "realm": "00008",
+      "source_author": "Ashish Vaswani / Yoshua Bengio / Geoffrey Hinton (NoticingMind Synthesis)",
+      "source_work": "NoticingMind Realm 00008: Inside the LLM Mind",
+      "source_books": [],
+      "tagline": "Fix hallucinating prompts and cut AI API bills by designing around vector geometry, self-attention budgets, Dense vs. Sparse MoE tiers, and test-time reasoning depth.",
+      "what_it_is": "An engineering design and debugging protocol translating four transformer mechanisms — high-dimensional vector disambiguation, finite softmax attention budgets, Dense vs. Sparse Mixture-of-Experts model tiering, and test-time recurrent depth (Prelude -> Reasoning Loop -> Coda) — into clean prompts, orthogonal tool schemas, deterministic code offloads, and right-sized SMB AI pipelines.",
+      "when_to_use": "Use when an AI agent picks wrong tools, drops instructions inside large contexts, hallucinates on RAG queries, fails multi-step logic, or racks up excessive monthly token spend.",
+      "smb_problems_solved": [
+        "Slashing monthly LLM API spend 50%-80% by routing simple steps to deterministic code or small fast tiers and reserving frontier reasoning models for hard steps",
+        "Fixing flaky multi-tool agents by separating colliding tool schemas with orthogonal boundaries and exclusions",
+        "Eliminating mid-prompt instruction drift by pruning context-window attention distractors",
+        "Stopping exact-math and counting hallucinations by splitting deterministic computation out of LLM token prediction"
+      ],
+      "deliverables": [
+        "Root failure diagnosis across Vector Collision, Attention Dilution, Model Tiering, and Reasoning Depth",
+        "Semantic Disambiguation & Orthogonal Tool Boundary table",
+        "Attention-Budget context diet & hard-invariant placement map",
+        "Stage-by-stage Pipeline Tiering plan with golden test suite and cost forecast"
+      ],
+      "triggers": [
+        "debug our hallucinating prompt or RAG pipeline",
+        "cut our LLM API token costs",
+        "right-size AI models dense vs MoE vs reasoning",
+        "fix agent calling the wrong tool",
+        "optimize prompt attention budget",
+        "architect an SMB AI workflow cleanly"
+      ],
+      "repo_path": "skills/nm-llm-architecture-prompt-budget/SKILL.md",
+      "supporting_files": [
+        "skills/nm-llm-architecture-prompt-budget/references/llm-tier-and-attention-guide.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-pope-projection-filter-audit",
+      "title": "Projection Filter & Context-Gate Reality Check",
+      "category": "Executive Clarity & Self-Regulation",
+      "realm": "00031",
+      "source_author": "Dr. Robert Pope",
+      "source_work": "Dr. Robert Pope Consciousness Teachings & NoticingMind Realm 00031 (Optical Projection Booth)",
+      "source_books": [],
+      "tagline": "Step behind your own judgment filters and rescue ignored positive evidence before firing off a reactive email or escalating a workplace conflict.",
+      "what_it_is": "A 3-minute executive reality-testing protocol grounded in Dr. Robert Pope's 'Projected First, Then Perceived' and 'Decisive Context Gate' principles (aligned with cognitive confirmation-bias research) that names active distortion filters, rescues disconfirming evidence from the IGNORED bin, strips events down to camera-only neutral facts, and generates three ordinary hypotheses before replying.",
+      "when_to_use": "Use before answering a terse client message, preparing a tense 1:1 or co-founder conversation, or whenever a neutral delay or blunt critique instantly feels hostile or catastrophic.",
+      "smb_problems_solved": [
+        "Preventing defensive founder email replies that escalate minor client check-ins into full churn",
+        "Debiasing performance reviews and team conflict by separating observable deliverables from inherited personality labels",
+        "Countering negativity tunneling where leaders dismiss 3 recent wins while obsessing over 1 sharp comment",
+        "Restoring calm fact-based verification without sacrificing firm contractual or ethical boundaries"
+      ],
+      "deliverables": [
+        "Active Filter Slot readout (Not Enough / Out to Get Me / Pass-Fail / Custom Label)",
+        "Paired Context-Gate Evidence table (Spotlight vs. Rescued From IGNORED Bin)",
+        "Zero-Mind-Reading Neutral Camera Transcript",
+        "Three plausible alternative hypotheses + clear-daylight draft response & boundary check"
+      ],
+      "triggers": [
+        "step behind the projector",
+        "separate facts from assumptions in this tense email",
+        "check my projection filter before replying",
+        "audit confirmation bias in team conflict",
+        "context gate reality check",
+        "calmly respond to blunt client feedback"
+      ],
+      "repo_path": "skills/nm-pope-projection-filter-audit/SKILL.md",
+      "supporting_files": [
+        "skills/nm-pope-projection-filter-audit/templates/filter-and-context-gate-audit.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-pope-alignment-gauge-inquiry",
+      "title": "Alignment-Gauge Emotion Debugger & Passion-for-Being-Wrong Inquiry",
+      "category": "Executive Clarity & Self-Regulation",
+      "realm": "00031",
+      "source_author": "Dr. Robert Pope",
+      "source_work": "Dr. Robert Pope Consciousness Teachings & NoticingMind Realm 00031 (Indicator, Not Evidence)",
+      "source_books": [],
+      "tagline": "Repatch painful emotion from a court verdict into a red dashboard lamp, unpack compound feelings, and falsify distorted stories with a passion for being wrong.",
+      "what_it_is": "A non-clinical 5-minute cognitive inquiry protocol applying Dr. Robert Pope's 'Indicator, Not Evidence' framework (aligned with CBT emotional-reasoning reappraisal): triaging genuine safety/external actions first, deconstructing compound stress into Anger/Sadness/Fear, completing the ownership formula ('I feel X because I choose to believe Y'), and falsifying painful absolutes via 'Passion for Being Wrong'.",
+      "when_to_use": "Use when shame, dread, helplessness, jealousy, or frustration spikes after a mistake, rejection, or cash squeeze and starts masquerading as factual proof — or when suppressing stress keeps rebounding.",
+      "smb_problems_solved": [
+        "Accelerating founder recovery after public launch errors, lost proposals, or tough board meetings",
+        "Stopping emotional reasoning ('I feel overwhelmed, therefore the business is doomed') from derailing calm cash-flow triage",
+        "Neutralizing competitor envy and perfectionist shame in under 5 minutes without fake toxic positivity",
+        "Separating real operational emergencies (acted on immediately) from falsifiable absolute self-stories"
+      ],
+      "deliverables": [
+        "Safety & Real-External-Action Triage gate",
+        "3-Channel Base Emotion Mixer readout (Anger / Sadness / Fear -> Compound State)",
+        "Completed Dr. Pope 2-Step Ownership & Passion-for-Being-Wrong factual accuracy check",
+        "Sober, evidence-true replacement statement + single clean 24-hour action"
+      ],
+      "triggers": [
+        "repatch feeling from verdict to dashboard indicator",
+        "unpack shame dread or helplessness after a mistake",
+        "apply passion for being wrong inquiry",
+        "stop emotional reasoning spiral",
+        "debug limiting belief after rejection",
+        "alignment gauge reset"
+      ],
+      "repo_path": "skills/nm-pope-alignment-gauge-inquiry/SKILL.md",
+      "supporting_files": [
+        "skills/nm-pope-alignment-gauge-inquiry/templates/alignment-gauge-inquiry-card.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-pope-clarity-over-control",
+      "title": "Inner Clarity Over Force & Neutral-Observer Reset Protocol",
+      "category": "Leadership, Influence & Self-Regulation",
+      "realm": "00031",
+      "source_author": "Dr. Robert Pope",
+      "source_work": "Dr. Robert Pope Consciousness Teachings & NoticingMind Realm 00031 (Inner Power vs. Control & Master Console)",
+      "source_books": [],
+      "tagline": "Drop coercive micromanagement that triggers rebellion, step into the Neutral Observer seat, ground hot emotional charge, and lift the single lowest anchor dragging your mean.",
+      "what_it_is": "A non-clinical executive leadership and composure protocol combining Dr. Robert Pope's Inner Clarity vs. Control model (grounded in Psychological Reactance and ACT decentering), 'What You Resist Persists' damping, the Tri-Pole Neutral Observer switch, emotional-charge grounding ('Who would I be if I didn't believe this?'), and a 6-channel Lowest-Anchor Subjective Clarity Console.",
+      "when_to_use": "Use when micromanaging or pushing harder triggers team/prospect pushback, when fighting a habit amplifies it, when positive affirmations snap back under hot charge, or when 1-2 hot anchors create chronic executive mental noise.",
+      "smb_problems_solved": [
+        "Breaking founder micromanagement cycles that spark defensive slowdowns and senior-hire churn",
+        "Distinguishing firm, calm written boundaries from coercive hovering, nagging, and guilt-pressure",
+        "Pinpointing the 1-2 lowest-dragging belief/operating rails (e.g., Mistakes or Hurry) draining daily leadership composure",
+        "Replacing desperate high-pressure sales/recruiting tactics with calm, unforced clarity"
+      ],
+      "deliverables": [
+        "Coercive-Force vs. Calm-Boundary separation ledger",
+        "Critic [-] to Neutral Observer [0] decentering script",
+        "6-Channel Subjective Clarity Heuristic Console identifying the 1-2 lowest hot anchors",
+        "Charge-grounding inquiry + one unforced leadership action in your own lane"
+      ],
+      "triggers": [
+        "stop micromanaging and triggering pushback",
+        "clarity over control reset",
+        "step into neutral observer seat",
+        "find the lowest anchor dragging my focus down",
+        "ground hot emotional charge before reframing",
+        "separate firm boundaries from coercive force"
+      ],
+      "repo_path": "skills/nm-pope-clarity-over-control/SKILL.md",
+      "supporting_files": [
+        "skills/nm-pope-clarity-over-control/templates/lowest-anchor-clarity-console.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-geb-strange-loop-debugger",
+      "title": "Strange-Loop, Isomorphism & Formal-System Boundary Debugger",
+      "category": "Systems Logic & Decision Science",
+      "realm": "00027",
+      "source_author": "Douglas Hofstadter / Kurt Gödel",
+      "source_work": "NoticingMind Realm 00027: Gödel, Escher, Bach — Strange Loops",
+      "source_books": ["Gödel, Escher, Bach: An Eternal Golden Braid (Douglas Hofstadter)"],
+      "tagline": "Step outside impossible rules to spot hidden invariants, audit whether KPIs still mirror reality 1-to-1, break self-feeding loops, and map your rulebook's Card G blind spots.",
+      "what_it_is": "A four-beat systems-logic debugger built from GEB's core formal mechanisms: (1) MIU Mod-3 Step-Outside Invariant Check (escaping impossible M-mode grinds), (2) pq- Isomorphism Mirror Audit (testing 1-to-1 symbol-to-reality fidelity), (3) Strange Loop & Inviolate Substrate Check (unwinding self-poisoning agent/team feedback loops), and (4) Gödel Card G / Card G2 Incompleteness mapping for policies, rubrics, and Goodhart-prone KPIs.",
+      "when_to_use": "Use when grinding inside rules without reaching the target, when green KPI dashboards contradict hurting customers/cash, when AI agents or teams trap themselves in self-reinforcing loops, or when designing comp plans, SLAs, and guardrails.",
+      "smb_problems_solved": [
+        "Diagnosing Goodhart's Law KPI drift where metrics turn green while customer retention and cash worsen",
+        "Unblocking teams grinding inside structurally impossible pricing, margin, or approval rule-sets",
+        "Debugging self-poisoning AI agent memory loops and self-fulfilling team labels",
+        "Anticipating the exact next loophole (Card G2) before bolting rigid bureaucratic patches onto company policies"
+      ],
+      "deliverables": [
+        "M-Mode Grind vs. I-Mode Hidden Invariant diagnosis",
+        "Symbol-to-Reality Isomorphism Mirror Audit table",
+        "Strange Loop Feedback & Inviolate Hardware/Code Substrate map",
+        "Card G1 blind-spot list, predicted Card G2 patch loophole, and Outer-Floor Human Judgment Valve"
+      ],
+      "triggers": [
+        "debug a strange loop or self-reinforcing feedback cycle",
+        "audit KPIs for Goodhart drift and broken isomorphism",
+        "step outside impossible rules hidden invariant",
+        "find policy blind spots Card G and Card G2",
+        "metrics look green while customers hurt",
+        "GEB formal system audit"
+      ],
+      "repo_path": "skills/nm-geb-strange-loop-debugger/SKILL.md",
+      "supporting_files": [
+        "skills/nm-geb-strange-loop-debugger/templates/strange-loop-system-audit.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-elemental-polarity-compass",
+      "title": "Elemental Star Tri-Axis Polarity & Team Complementarity Diagnostic",
+      "category": "Team Alignment & Leadership",
+      "realm": "00001",
+      "source_author": "James Brady",
+      "source_work": "NoticingMind Realm 00001: Elemental Star (6-12-8 Polar Octahedron Architecture)",
+      "source_books": [],
+      "tagline": "Map founder, team, or product balance across Light/Black, Fire/Water, and Air/Earth — then flip 180° to pinpoint the exact missing complement.",
+      "what_it_is": "A structured qualitative polarity diagnostic implementing James Brady's original 6-12-8 Elemental Star geometry: scoring 3 orthonormal axes (Light/Black, Fire/Water, Air/Earth), identifying the active Tri-Element World (e.g., Starfire, Sunstone, Abyss) and Living Boundary Fusion, executing the exact 180° polar flip to expose missing complementary capabilities, and installing concrete role, ritual, and product counterweights.",
+      "when_to_use": "Use when diagnosing co-founder or leadership team blind spots, scoping a complementary executive hire (avoiding clone hiring), balancing product vision vs. durable execution, or reframing cross-department tensions constructively.",
+      "smb_problems_solved": [
+        "Stopping founders from hiring clones of themselves who double existing blind spots",
+        "Diagnosing why high-vision teams fail to finish durable systems (or why deep craft shops stay invisible in the market)",
+        "Reframing sales-vs-delivery or speed-vs-reliability team friction as stabilizing complementary poles",
+        "Translating missing operating traits into concrete weekly calendar rituals and partner profiles"
+      ],
+      "deliverables": [
+        "3-Axis Elemental Polarity Scoreboard backed by concrete behavioral evidence",
+        "Active Triad World, Living Boundary Edge, Superpower & Overuse Risk profile",
+        "Exact 180° Polar Flip Opposite Complement diagnostic",
+        "Three 30-day operational counterweights (People, Cadence, Product/GTM)"
+      ],
+      "triggers": [
+        "run elemental star polarity diagnostic",
+        "find our team's missing complementary profile",
+        "avoid clone hiring for a key leadership role",
+        "balance product vision against durable craft",
+        "180 degree polar flip team audit",
+        "map Light Black Fire Water Air Earth balance"
+      ],
+      "repo_path": "skills/nm-elemental-polarity-compass/SKILL.md",
+      "supporting_files": [
+        "skills/nm-elemental-polarity-compass/references/elemental-6-12-8-matrix.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-hermetic-systems-lens",
+      "title": "Seven Hermetic Principles Systems-Thinking & Cycle Diagnostic",
+      "category": "Strategy, Focus & Leverage",
+      "realm": "00004",
+      "source_author": "Three Initiates / Classical Hermeticism (Secular Systems Translation)",
+      "source_work": "NoticingMind Realm 00004: Laws of Hermetics (The Kybalion)",
+      "source_books": ["The Kybalion (Three Initiates)"],
+      "tagline": "Diagnose repeating business cycles, micro-to-macro flaws, reactive drift, and spark-vs-structure gaps through seven secular Hermetic systems lenses.",
+      "what_it_is": "A secular operational review translating all 7 classical Hermetic principles — Mentalism (blueprint), Correspondence (micro-to-macro mirror), Vibration (cadence reset), Polarity (+15% dial shift), Rhythm (Neutralization Plane pendulum hedge), Cause & Effect (upstream ownership), and Gender (Projective spark vs. Receptive vessel balance) — into concrete SMB strategic levers.",
+      "when_to_use": "Use during quarterly business reviews, when breaking recurring feast-or-famine revenue swings, when a giant organizational problem feels too tangled to diagnose except through one micro-sample, or when ideas outpace execution systems.",
+      "smb_problems_solved": [
+        "Ending agency and SMB feast-or-famine revenue pendulums with a structural Rhythm Neutralization Plane",
+        "Diagnosing company-wide dysfunction rapidly by inspecting one real client call or onboarding ticket (Correspondence)",
+        "Shifting leadership out of reactive firefighting ('bad luck') into owned 30-60 day upstream causes",
+        "Balancing scattered outbound creative sparks against missing CRM, documentation, and fulfillment vessels"
+      ],
+      "deliverables": [
+        "Complete 7-Seal Operational Diagnostic matrix (Observation + Concrete Secular Lever per law)",
+        "Micro-to-Macro Correspondence mirror trace",
+        "Rhythm Neutralization Plane hedge spec for recurring swings",
+        "Top 2 highest-leverage seals locked for 7-day execution"
+      ],
+      "triggers": [
+        "run a 7 hermetic principles business review",
+        "break our feast or famine revenue pendulum",
+        "audit projective spark vs receptive systems balance",
+        "apply correspondence micro to macro diagnostic",
+        "shift from reactive effect to upstream cause",
+        "kybalion systems thinking lens"
+      ],
+      "repo_path": "skills/nm-hermetic-systems-lens/SKILL.md",
+      "supporting_files": [
+        "skills/nm-hermetic-systems-lens/templates/hermetic-7-lens-review.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-bashar-excitement-belief-frames",
+      "title": "Excitement-Compass, Root-Belief Swap & Lag-Tolerance Protocol",
+      "category": "Executive Clarity & Self-Regulation",
+      "realm": "00030",
+      "source_author": "Darryl Anka / Bashar (Secular Psychological Extraction)",
+      "source_work": "NoticingMind Realm 00030: Bashar's Formula & Parallel Reality Frames",
+      "source_books": [],
+      "tagline": "Act at 100% effort on your cleanest available curiosity with zero tunnel-blinder insistence, swap hidden root definitions, stop re-litigating past frames, and hold steady past momentum lag.",
+      "what_it_is": "A secular, empirically grounded perceptual reset translating four behavioral mechanics: the 3-Part Formula (Available-Right-Now Curiosity x 100% Effort x 0% Outcome Insistence), Smoked-Glass Root-Belief Unshroud & Swap (bypassing forced-positivity rebound), releasing printed past frames ('Stop Scraping Frame #4,192'), and the 72-Hour Hold-Through-Lag rule protecting new habits and culture shifts from premature relapse.",
+      "when_to_use": "Use when rigid outcome attachment blinds you to better side doors, when forced positivity rebounds after rejection or delay, when ruminating on an already-printed mistake, or when tempted to abandon a healthy business/culture shift before real-world lag clears.",
+      "smb_problems_solved": [
+        "Breaking founder tunnel vision on one blocked deal or script so better adjacent referrals and offers become visible",
+        "Preventing sales-rejection spirals by surfacing and swapping hidden failure definitions into clean data or leverage",
+        "Stopping wasted hours re-litigating closed mistakes instead of shifting tone for the very next customer interaction",
+        "Preventing Day-2 relapse on outreach, delegation, and management upgrades while team/pipeline lag catches up"
+      ],
+      "deliverables": [
+        "3-Part Formula execution block (Available-Now pick + 100% effort timebox + released narrow script)",
+        "Smoked-Glass Root-Belief Swap exposing 2-3 new exits on the unchanged neutral fact",
+        "Frozen-Frame release & next-frame posture shift",
+        "72-Hour / 14-Day Hold-Through-Lag commitment removing mirror-pushing habits"
+      ],
+      "triggers": [
+        "release outcome insistence while keeping 100 percent effort",
+        "unshroud and swap hidden root belief after rejection",
+        "stop scraping a frozen past mistake",
+        "72 hour hold through lag protocol",
+        "don't push the mirror reset",
+        "apply bashar 3-part formula practically"
+      ],
+      "repo_path": "skills/nm-bashar-excitement-belief-frames/SKILL.md",
+      "supporting_files": [
+        "skills/nm-bashar-excitement-belief-frames/templates/excitement-and-lag-worksheet.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    },
+    {
+      "slug": "nm-ux-laws-makeitstick-auditor",
+      "title": "10 UX Laws, Ryo Lu Calm Craft & Make-It-Stick Interface Auditor",
+      "category": "Product, UX & Design Systems",
+      "realm": "ux-laws",
+      "source_author": "NoticingMind UX Constitution (10 Classical UX Laws / Ryo Lu / Peter C. Brown)",
+      "source_work": "NoticingMind Consolidated 10 UX Laws + Ryo Lu Craft + Make It Stick Standard",
+      "source_books": ["Make It Stick: The Science of Successful Learning (Peter C. Brown et al.)"],
+      "tagline": "Audit any web app, SaaS screen, or landing page across all 10 UX Laws, Ryo Lu calm craft, and 12 binary ship gates to erase clutter and AI slop.",
+      "what_it_is": "A rigorous Desktop (1440x900) and Mobile (390x844) UX audit protocol unifying all 10 Classical UX Laws (Jakob's, Hick's, Fitts's, Miller's, Proximity, Von Restorff, Serial Position, Tesler's, Doherty Threshold, Peak-End) with 6 Ryo Lu Software-Craft Pillars, 6 Make It Stick active-learning pillars, and 12 binary pass/fail ship gates (single solid CTA, <=3 boxes, '3 + Fold' choice budget, >=44px touch floor, <400ms Doherty speed, 5-second plain-human hook).",
+      "when_to_use": "Use when reviewing cluttered SaaS dashboards, landing pages, onboarding flows, or AI-generated UIs; fixing mobile touch and occlusion bugs; simplifying jargon walls; or running a pre-launch design-quality ship gate.",
+      "smb_problems_solved": [
+        "Doubling landing-page and SaaS trial clarity by enforcing 1 solid primary CTA, a 5-second plain-English hook, and progressive disclosure",
+        "Eliminating 'AI slop' box-on-box clutter, competing solid accent badges, and unglossed acronym walls",
+        "Catching mobile abandonment bugs (tiny <44px buttons, floating overlay occlusion, broken browser Back history, unconfirmed destructive buttons)",
+        "Turning passive slide-deck onboarding into active Predict-Prove mastery with memorable Peak-End closure"
+      ],
+      "deliverables": [
+        "12-Gate Binary Ship Scorecard (Pass/Fail with exact measured metrics)",
+        "Systemic Root-Cause Consolidation linking multi-law violations to single shared CSS/component levers",
+        "Ranked P0 -> P2 Findings Table with concrete Before -> After DOM/CSS fixes for Desktop & Mobile",
+        "Make-It-Stick active onboarding and Peak-End closure upgrade spec"
+      ],
+      "triggers": [
+        "audit this UI against the 10 UX laws",
+        "remove AI slop clutter and fix visual hierarchy",
+        "run the 12-gate Ryo Lu UX ship checklist",
+        "fix mobile touch targets and visual overload",
+        "apply Von Restorff and Hick's law to our dashboard",
+        "upgrade onboarding with Make It Stick predict-before-reveal"
+      ],
+      "repo_path": "skills/nm-ux-laws-makeitstick-auditor/SKILL.md",
+      "supporting_files": [
+        "skills/nm-ux-laws-makeitstick-auditor/templates/ux-10-laws-12-gate-scorecard.md"
+      ],
+      "repo_name": "h3ro-dev/noticingmind-systems-skills",
+      "repo_url": "https://github.com/h3ro-dev/noticingmind-systems-skills"
+    }
+  ]
+}
